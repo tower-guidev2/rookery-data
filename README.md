@@ -6,13 +6,14 @@ solely to host data assets attached to GitHub Releases.
 
 ## What is published here
 
-Each release carries seven assets: `manifest.json`, which describes
-the release contents, and six CBOR files — `tower.cbor`, `ring.cbor`,
+Each release carries eight assets: `manifest.json`, which describes
+the release contents, six CBOR files — `tower.cbor`, `ring.cbor`,
 `bell.cbor`, `frame.cbor`, `founder.cbor`, `change.cbor` — containing
 tower, ring, bell, frame, founder, and change data derived from Dove's
-Guide for Church Bell Ringers. The Belfry application downloads these
-assets directly and verifies them against the manifest; nothing in
-this repository is intended for human consumption.
+Guide for Church Bell Ringers, and `atlas-markers.cborgz`, a
+gzip-compressed CBOR file of tower map markers. The Belfry application
+downloads these assets directly and verifies them against the manifest;
+nothing in this repository is intended for human consumption.
 
 ## Release conventions
 
@@ -22,8 +23,8 @@ this repository is intended for human consumption.
 
   `https://github.com/tower-guidev2/rookery-data/releases/download/belfry-YYYY-MM/<filename>`
 
-- Releases are never marked as GitHub's "Latest"; the release in use
-  is selected by the Belfry application's own configuration.
+- GitHub's "Latest" mark does not select the release in use; the
+  Belfry application's own configuration does.
 - Old releases are never deleted, allowing the application to roll
   back to a previous month's data if required.
 
